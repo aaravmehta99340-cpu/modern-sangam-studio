@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maps &amp; Directions — Modern Sangam Studio | Patna</title>
+  <meta name="description" content="Find Modern Sangam Studio on Ram Lakhan Singh Path, Ashiana–Digha Road, Nepali Nagar / Rukanpura, Patna 800025. Live map, hours, landmarks, and directions." />
+  <link rel="icon" type="image/png" href="assets/images/studio-logo-clean.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="maps">
+  <main>
+    <section class="page-hero">
+      <span class="page-hero-watermark" aria-hidden="true">Maps</span>
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Maps &amp; Directions</span></div>
+        <div class="page-hero-grid">
+          <div>
+            <span class="eyebrow" id="mapsLiveStatus">Ashiana–Digha Rd · Patna</span>
+            <h1 class="display-xl" style="margin-top:14px;">Visit the <em class="italic-accent">Studio</em>.</h1>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;justify-self:end;">
+            <a href="https://www.google.com/maps/dir/?api=1&destination=25.6291173,85.0850724" target="_blank" rel="noopener" class="btn-primary">Get Directions ↗</a>
+            <button type="button" class="btn-ghost" data-copy-text="Ram Lakhan Singh Path, Ashiana–Digha Rd (near Exotica Hotel / Nepali Nagar area), Jagat Vihar Colony, Rukanpura, Patna, Bihar 800025" data-copy-label="Address copied">Copy Address</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="map-frame-wrap" data-reveal>
+          <iframe
+            src="https://maps.google.com/maps?q=25.6291173,85.0850724+(Modern+Sangam+Studio)&z=16&output=embed"
+            title="Modern Sangam Studio location on Google Maps"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <div class="split-2">
+          <div data-reveal>
+            <span class="eyebrow">Exact Location</span>
+            <h2 class="display-lg" style="margin-top:14px;">Landmarks &amp; <em class="italic-accent">Access</em>.</h2>
+            <div class="fact-list">
+              <div class="fact-row">
+                <span class="fact-lbl">Address</span>
+                <span>Ram Lakhan Singh Path, Ashiana–Digha Rd, Jagat Vihar Colony, Rukanpura, Patna, Bihar 800025</span>
+              </div>
+              <div class="fact-row">
+                <span class="fact-lbl">Landmarks</span>
+                <span>Near Exotica Hotel &amp; Bhadhai Banquet Hall, Nepali Nagar area</span>
+              </div>
+              <div class="fact-row">
+                <span class="fact-lbl">Plus Code</span>
+                <span>
+                  <span class="mono" style="font-size:13px;">J3HP+J2 Patna, Bihar</span>
+                  <button type="button" class="btn-card" style="margin-left:10px;" data-copy-text="J3HP+J2 Patna, Bihar" data-copy-label="Plus Code copied">Copy</button>
+                </span>
+              </div>
+              <div class="fact-row">
+                <span class="fact-lbl">Phone</span>
+                <span><a href="tel:+916202103835" style="color:var(--ochre-deep);font-weight:600;">062021 03835</a> · <a href="tel:+917488021159">+91 74880 21159</a></span>
+              </div>
+            </div>
+            <div style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap;">
+              <a href="https://www.google.com/maps/place/Modern+Sangam+Studio/@25.6291173,85.0850724,17z/data=!3m1!4b1!4m6!3m5!1s0x39ed5781190546b5:0x8ede50c5f18bd2e4!8m2!3d25.6291173!4d85.0850724!16s%2Fg%2F11kbr7zdnf?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="btn-ghost">Open Full Map Pin ↗</a>
+              <a href="contact.html" class="btn-primary">Book a Visit →</a>
+            </div>
+          </div>
+
+          <div data-reveal data-reveal-delay="1">
+            <span class="eyebrow">Opening Hours (IST)</span>
+            <h2 class="display-lg" style="margin-top:14px;">Weekly <em class="italic-accent">Schedule</em>.</h2>
+            <p class="muted" style="font-size:14px;margin:10px 0 22px;">Today’s row is highlighted automatically using Patna (IST) time. Please call before visiting on Sundays or holidays.</p>
+            <div class="hours-table" id="hoursTable"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="catalog-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
